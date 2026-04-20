@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mūzikas pieraksts</title>
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 2rem; background: #f8f9fa; }
+    .container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+    h1 { color: #667eea; border-bottom: 3px solid #667eea; padding-bottom: 0.5rem; }
+    h2 { color: #764ba2; margin-top: 1.8rem; }
+    h3 { color: #667eea; margin-top: 1rem; }
+    .notation-box { background: #f9f4f0; border: 2px solid #d4a574; border-radius: 8px; padding: 1.5rem; margin: 1.5rem 0; }
+    .definition { background: #f0f4ff; border-left: 4px solid #667eea; padding: 1rem; margin: 0.8rem 0; border-radius: 4px; font-weight: bold; }
+    .summary { background: #e8f5e9; border-left: 4px solid #4caf50; padding: 1rem; margin: 1.5rem 0; border-radius: 4px; }
+    .code-box { background: #f4f4f4; border-left: 3px solid #999; padding: 0.8rem; margin: 0.8rem 0; font-family: monospace; overflow-x: auto; }
+    ul { line-height: 1.8; margin: 0.8rem 0; }
+    li { margin: 0.4rem 0; }
+    .nav { display: flex; justify-content: space-between; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #ddd; }
+    a { color: #667eea; text-decoration: none; font-weight: bold; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎼 8. Mūzikas pieraksts</h1>
+
+    <h2>Kas ir mūzikas pieraksts?</h2>
+    <p>Mūzikas pieraksts ir <strong>sistēma, ar kuru mēs rakstām mūziku uz papīra</strong>. Tas ir kā "mūzikas rakstīšanas valoda" — ta vēstī mūziķim, kas spēlēt, kādu tempu un kādā skaļumā. Bez pieraksta, mūziciens nezinātu, ko atskaņot!</p>
+
+    <hr style="border: none; border-top: 1px solid #ddd; margin: 2rem 0;">
+
+    <h2>Pieraksta komponenti</h2>
+
+    <div class="notation-box">
+      <h3>1️⃣ Darbstīgas (Stīgu)</h3>
+      <div class="definition">Darbstīgas ir 5 paralēlas līnijas, uz kurām tiek uzrādītas notas. Tas ir kā "mūzikas papīrs".</div>
+      <ul>
+        <li><strong>Standarta darbstīgām:</strong> 5 horizontālas līnijas</li>
+        <li><strong>Ateltās vietas:</strong> starp līnijas arī var būt notas</li>
+        <li><strong>Kopā vietu:</strong> 11 (5 līnijas + 6 vietas starp tām)</li>
+        <li><strong>Labas un kreisās zīmes:</strong> atslēga norāda, kuras notas ir kuras</li>
+      </ul>
+      <div class="code-box">
+        ━━━━━━ (līnija 5)<br>
+        ━━━━━━ (līnija 4)<br>
+        ━━━━━━ (līnija 3)<br>
+        ━━━━━━ (līnija 2)<br>
+        ━━━━━━ (līnija 1)
+      </div>
+    </div>
+
+    <div class="notation-box">
+      <h3>2️⃣ Atslēgas (Klaves)</h3>
+      <div class="definition">Atslēga ir zīme stīgu sākumā, kas norāda, kuras notas STĀV uz stīgām.</div>
+      <ul>
+        <li><strong>Skatit-atslēga (G-atslēga)</strong>
+          <ul>
+            <li>Izskatās kā spirāle ar vilcienu</li>
+            <li>Parast izmanto dziessanas un augstajiem instrumentiem (vijole, flautas)</li>
+            <li>Vidējā rinda ir "G" nots</li>
+          </ul>
+        </li>
+        <li><strong>Bas-atslēga (F-atslēga)</strong>
+          <ul>
+            <li>Izskatās kā rāpņu punktiem "F" burts</li>
+            <li>Izmanto zemajiem instrumentiem un dziesmas bass (čells, kontrabass, tuba)</li>
+            <li>4. rinda ir "F" nots</li>
+          </ul>
+        </li>
+        <li><strong>C-atslēga (Altā-atslēga)</strong>
+          <ul>
+            <li>Retas un izmanto vidējiem instrumentiem (violas)</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="notation-box">
+      <h3>3️⃣ Notas un to valovības</h3>
+      <div class="definition">Nota ir noteikts skaņa punkts uz darbstīgas. Notas augstums norāda augstumu, un formas norāda ilgumu.</div>
+      <ul>
+        <li><strong>Notu augstums:</strong> nots augstāk uz stīgas = augstāka skaņa; zemāk = zemāka skaņa</li>
+        <li><strong>Notu ilgums:</strong> dažādas formas nozīmē dažādus laikus
+          <ul>
+            <li>○ (vesela nota) = 4 sitieni</li>
+            <li>𝅗𝅥 (puse nota) = 2 sitieni</li>
+            <li>♩ (ceturtnota) = 1 sitiens</li>
+            <li>♪ (astotdaļnota) = 0.5 sitieni</li>
+            <li>♬ (sakskantenota) = 0.25 sitieni</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <div class="notation-box">
+      <h3>4️⃣ Pauzes (Velcējumi)</h3>
+      <div class="definition">Pauzīne ir "klusums" mūzikā. Tai ir tāds pats ilgums kā notam.</div>
+      <ul>
+        <li><strong>Vesela pauzīne:</strong> 4 sitieni klusuma</li>
+        <li><strong>Puse pauzīne:</strong> 2 sitieni klusuma</li>
+        <li><strong>Ceturtnpauzīne:</strong> 1 sitiens klusuma</li>
+      </ul>
+    </div>
+
+    <div class="notation-box">
+      <h3>5️⃣ Taktsmērs (Laika laika paraksts)</h3>
+      <div class="definition">Taktsmērs norāda, cik sitienu ir katrā takts (mērīšanas grupa). Tas tiek rakstīts divos skaitļos — augšā un apakšā.</div>
+      <ul>
+        <li><strong>4/4 taktsmērs</strong>
+          <ul>
+            <li>Augšā: 4 — 4 sitieni uz takts</li>
+            <li>Apakšā: 4 — ceturtnotas = 1 sitiens</li>
+            <li>Visvairāk izmantots taktsmērs!</li>
+          </ul>
+        </li>
+        <li><strong>3/4 taktsmērs (Valši)</strong>
+          <ul>
+            <li>3 sitieni uz takts (1-2-3, 1-2-3)</li>
+            <li>Tipiska valša skaņa</li>
+          </ul>
+        </li>
+        <li><strong>2/4 taktsmērs (Marši)</strong>
+          <ul>
+            <li>2 sitieni uz takts</li>
+            <li>Skan marša skaņa</li>
+          </ul>
+        </li>
+        <li><strong>6/8 taktsmērs</strong>
+          <ul>
+            <li>6 astotdaļnotas uz takts</li>
+            <li>Dažādi atmosfēra (it kā 2 grupas no 3)</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <hr style="border: none; border-top: 1px solid #ddd; margin: 2rem 0;">
+
+    <h2>Dinamiske zīmes (Skaļuma instrukcijas)</h2>
+    <div class="notation-box">
+      <ul>
+        <li><strong>pp (pianissimo)</strong> — ļoti klusu</li>
+        <li><strong>p (piano)</strong> — klusu</li>
+        <li><strong>mp (mezzo-piano)</strong> — nedaudz klusu</li>
+        <li><strong>mf (mezzo-forte)</strong> — vidēji skaļu</li>
+        <li><strong>f (forte)</strong> — skaļu (parastais)</li>
+        <li><strong>ff (fortissimo)</strong> — ļoti skaļu</li>
+        <li><strong>crescendo (<)</strong> — pamazām skaļāk</li>
+        <li><strong>diminuendo (>)</strong> — pamazām klusāk</li>
+      </ul>
+    </div>
+
+    <h2>Tempi instrukcijas</h2>
+    <ul>
+      <li><strong>Largo</strong> — ļoti lēns tempi</li>
+      <li><strong>Adagio</strong> — lēns tempi</li>
+      <li><strong>Andante</strong> — vidējs, staigājoš temp</li>
+      <li><strong>Allegro</strong> — ātrs, vesels</li>
+      <li><strong>Presto</strong> — ļoti ātrs tempi</li>
+    </ul>
+
+    <h2>Notu tīpjūmas (Noteheads)</h2>
+    <div class="notation-box">
+      <h3>Notu augstuma nosaukšana</h3>
+      <div class="code-box">
+        C - D - E - F - G - A - H (B) - C (un tālāk atkārtojas)<br>
+        do - re - mi - fa - sol - la - si - do
+      </div>
+      <ul>
+        <li><strong>C (Do):</strong> sākuma nots (vidējais C pēc C klavierēs)</li>
+        <li><strong>D (Re):</strong> otrā nots</li>
+        <li>... un tā tālāk caur oktāvu!</li>
+      </ul>
+    </div>
+
+    <h2>Akordi un šifrs (Harp símjūms)</h2>
+    <div class="notation-box">
+      <div class="definition">Akordu šifra ir vienkāršs veids, kā rakstīt akordus bez visa pieraksta.</div>
+      <ul>
+        <li><strong>C</strong> — C-dur akords (C-E-G)</li>
+        <li><strong>Cm</strong> — C-moll akords (C-Es-G)</li>
+        <li><strong>C7</strong> — C septiņu akords</li>
+        <li><strong>Csus4</strong> — suspendējums</li>
+      </ul>
+      <p><strong>Piemērs:</strong> Ģitāristu un pianīstu bieži skaņo no akordiem, nevis no pilnā pieraksta.</p>
+    </div>
+
+    <h2>Atcerēties — mūzikas pieraksts ir svarīgs!</h2>
+    <div class="summary">
+      <strong>Pieraksta svarīgums:</strong>
+      <ul>
+        <li>📝 Bez pieraksta, komponista skaņa pazust</li>
+        <li>📝 Mūzikas var skaņot tūkstošus gadus pēc to radīšanas</li>
+        <li>📝 Mūziķi no dažādajām valstīm var kopā spēlēt pēc pieraksta</li>
+        <li>📝 Pieraksts ir mūzikas "valoda" — universāls!</li>
+      </ul>
+    </div>
+
+    <div class="nav">
+      <a href="index.html">← Atpakaļ uz sākumu</a>
+      <a href="7-kora-muzika.html">← Kora un vokālā mūzika</a>
+      <a href="9-skanas-ipasibas.html">Tālāk: Skaņas īpašības →</a>
+    </div>
+  </div>
+</body>
+</html>
